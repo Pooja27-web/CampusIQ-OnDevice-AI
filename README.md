@@ -1,6 +1,16 @@
 Intelligence without boundaries. Privacy without compromise.
 Bringing AI-powered institutional knowledge directly to your device.
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![Model](https://img.shields.io/badge/Model-Qwen2.5_1.5B-615CED)
+![Ollama](https://img.shields.io/badge/Inference-Ollama-black)
+![BM25](https://img.shields.io/badge/Retrieval-BM25-blue)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![RAG](https://img.shields.io/badge/Architecture-RAG-7C3AED)
+![Offline](https://img.shields.io/badge/Mode-Offline-success)
+![Status](https://img.shields.io/badge/Status-Prototype-orange)
+
+
 # CampusIQ — On-Device Campus Intelligence
 
 > Private. Local. Intelligent. AI-powered institutional knowledge at your fingertips.
