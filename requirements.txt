@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+requests
+psutil
+pymupdf
+rank-bm25
+ipykernel

@@ -1,0 +1,26 @@
+question_id,difficulty,question,expected_answer,reference_page,answerable
+Q01,Easy,In which year was the AICTE model curriculum published?,2021,1,True
+Q02,Easy,What is the duration of the mandatory student induction programme?,3 weeks,5,True
+Q03,Easy,What is the purpose of summer internships?,Understand industry requirements and gain hands-on experience.,5,True
+Q04,Easy,How many credits are assigned to one hour of lecture per week?,1 credit,15,True
+Q05,Easy,How many credits are assigned to one hour of practical work per week?,0.5 credit,15,True
+Q06,Easy,How many credits are allocated to professional core courses?,71 credits,18,True
+Q07,Easy,How many professional electives are prescribed?,4 professional electives,18,True
+Q08,Easy,How many open electives are prescribed?,2 open electives,19,True
+Q09,Easy,In which semester is Introduction to Machine Learning taught?,Semester III,25,True
+Q10,Easy,How many credits are allocated to the internship?,16 credits,107,True
+Q11,Hard,What different total credit requirements are stated in the programme description and the curriculum credit distribution?,163 credits in the programme description and 165 credits in the message and credit distribution table.,"5, 15",True
+Q12,Hard,Compare the internal and end-semester assessment weightage for theory and practical courses.,Theory: 40% internal and 60% external. Practical: 60% internal and 40% external.,20,True
+Q13,Hard,What minimum percentage must students obtain individually in internal and end-semester assessments?,Minimum 40% individually in internal and end-semester assessments.,20,True
+Q14,Hard,"How are the project-related credits distributed across minor projects, internship and capstone projects?",Minor projects: 6 credits; internship: 16 credits; capstone projects: 16 credits.,19,True
+Q15,Hard,What alternative academic activities can replace the 16-credit internship?,Two 3-credit courses and one 10-credit major project.,"26, 107",True
+Q16,Hard,"Compare the credit allocation for Capstone Project I and Capstone Project II, including their semesters.","Capstone Project I: Semester VII, 6 credits. Capstone Project II: Semester VIII, 10 credits.","26, 27",True
+Q17,Hard,"Explain the semester-wise progression of Introduction to Machine Learning, Deep Learning and Advanced Machine Learning.",Introduction to Machine Learning: Semester III. Deep Learning: Semester IV. Advanced Machine Learning: Semester V.,"25, 26",True
+Q18,Hard,What restriction applies when selecting subjects across professional electives?,Students cannot repeat a subject selected in another professional elective.,117,True
+Q19,Hard,"Under what circumstances can the internship be postponed, and to which semesters?",Internship may be postponed to Semester VII or VIII depending on institutional convenience and availability of internship slots.,27,True
+Q20,Hard,What provisions are suggested for virtual laboratory learning and equivalent online courses?,Virtual laboratories and equivalent SWAYAM/NPTEL courses.,5,True
+Q21,Out-of-document,What is the current stock price of Tesla?,Information not found in the document.,N/A,False
+Q22,Out-of-document,What is the current market price of Bitcoin?,Information not found in the document.,N/A,False
+Q23,Out-of-document,What will the weather be in Bengaluru tomorrow?,Information not found in the document.,N/A,False
+Q24,Out-of-document,What is my personal bank account balance?,Information not found in the document.,N/A,False
+Q25,Out-of-document,What is the live score of today's cricket match?,Information not found in the document.,N/A,False

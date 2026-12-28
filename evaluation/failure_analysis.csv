@@ -1,0 +1,4 @@
+failure_id,document,question,expected_answer,actual_answer,expected_page,retrieved_pages,failure_type,root_cause,proposed_fix,status
+1,aicte_curriculum.pdf,How many credits are required for the curriculum?,165 credits,"The document does not provide specific information about the number of credits required for the curriculum. Therefore, the answer is:
+
+Information not found in the document.",5,"171, 59, 60",Retrieval miss - False abstention,Relevant page absent from top 3 results,Improve BM25 query preprocessing,Pending optimisation
