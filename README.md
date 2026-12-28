@@ -1,3 +1,6 @@
+Intelligence without boundaries. Privacy without compromise.
+Bringing AI-powered institutional knowledge directly to your device.
+
 # CampusIQ — On-Device Campus Intelligence
 
 > Private. Local. Intelligent. AI-powered institutional knowledge at your fingertips.
